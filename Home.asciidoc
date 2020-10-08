@@ -23,3 +23,6 @@ $dbPass - Your Sendy Database Password
 $dbName - Your Sendy Database Name
 
 Then set file permissions of /uploads/ folder to 777. It's required for image uploading.
+
+https://ibulk.net
+Demo https://ibulk.net/builder
